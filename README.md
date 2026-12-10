@@ -1,0 +1,1 @@
+# acdsee-studio-standard-windows-photo-manager
